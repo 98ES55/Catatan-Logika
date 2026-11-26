@@ -46,6 +46,6 @@ END FUNCTION
 ```
 
 ## Edge Case
-- `jumlah_orang <= 0` atau bukan integer -> ditolak[span_8](start_span)[span_8](end_span).
-- `total_tagihan <= 0` -> ditolak[span_9](start_span)[span_9](end_span).
-- Pembulatan ke puluhan/ratusan sebelum dibagi mengubah total yang dikumpulkan[span_10](start_span)[span_10](end_span).
+- `jumlah_orang <= 0` atau bukan integer -> ditolak
+- `total_tagihan <= 0` -> ditolak.
+- Pembulatan ke puluhan/ratusan sebelum dibagi mengubah total yang dikumpulkan.
