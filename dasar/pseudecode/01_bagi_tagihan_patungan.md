@@ -8,7 +8,7 @@ Membagi total tagihan (termasuk pajak/biaya layanan) ke beberapa orang agar nomi
 ## Langkah Logika
 1. Validasi `jumlah_orang > 0` dan `total_tagihan > 0`
 2. Bulatkan `total_tagihan` menjadi bilangan bulat (`total_bulat`).
-3. Hitung `bagian_dasar` dan `sisa` pembagian[span_5](start_span)[span_5](end_span).
+3. Hitung `bagian_dasar` dan `sisa` pembagian.
 4. Alokasikan `sisa` sesuai `mode_sisa`
 5. Kembalikan daftar hasil.
 
